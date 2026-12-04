@@ -22,7 +22,7 @@ Education
 
 ### Rensselaer Polytechnic Institute
 Troy, NY  
-*Master of Science in Computer Science, magna cum laude*  
+*Master of Science in Computer Science*  
 *Aug. 2025 - May 2026*
 
 * **GPA**: 3.84 / 4.00
@@ -53,21 +53,14 @@ Sep. 2025 - May 2026
 * Utilized Qiskit's Estimator to extract a 100% homogeneous median noise profile to demonstrate how elevated noise levels induce Barren Plateaus, flattening the loss landscape and preventing convergence.
 * Trained and evaluated 12 distinct Noise models—running 3 iterations across a complete 4-configuration ablation matrix—to systematically isolate and quantify the impact of individual noise effects.
 
-### Undergraduate Mentor - Data Structures
-Jan. 2026 - May 2026  
+### Teaching Assistant – Undergraduate Mentor & Graduate Course Assistant
+Jan. 2023 – May 2026  
 *Rensselaer Polytechnic Institute*  
 *Troy, NY*
 
-* Guided 50+ students through challenging memory management and foundational data structure concepts, actively assisting with real-time code debugging.
-* Deconstructed 3+ complex topics—such as custom memory allocation, balanced search trees, and graph traversal—into clear, first-principles explanations to improve student comprehension.
-
-### Undergraduate Mentor - Intro To Algorithms
-Sep. 2024 - Dec. 2024  
-*Rensselaer Polytechnic Institute*  
-*Troy, NY*
-
-* Mentored 20+ students during weekly lab sessions, guiding them through complex algorithmic concepts and grading implementations to assess mathematical accuracy.
-* Evaluated 20+ student solutions across 4+ core algorithmic paradigms—including memoization approaches, greedy algorithms, linear optimization, and polynomial-time reductions—providing rigorous feedback on time-space complexity and NP-hardness proofs.
+* **Data Structures** – Graduate Course Assistant (Spring 2026); Undergraduate Mentor (Spring 2023). Guided 50+ students through memory management and data structure concepts, assisting with real-time code debugging and turning topics such as custom memory allocation, balanced search trees, and graph traversal into first-principles explanations. Helped with exam grading.
+* **Introduction to Algorithms** – Undergraduate Mentor (Fall 2024). Mentored 20+ students in weekly labs and evaluated solutions across greedy, memoization, linear optimization, and polynomial-time reduction paradigms, giving rigorous feedback on time-space complexity and NP-hardness proofs.
+* **Multivariable Calculus** – Undergraduate Mentor (Spring 2025). Helped 20+ students digest difficult and complicated concepts, providing intuitive and step by step explanations. Helped with exam grading.
 
 Projects
 ======
